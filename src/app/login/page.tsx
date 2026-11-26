@@ -5,7 +5,7 @@ import { loginAction } from "@/app/actions";
 import { Lock } from "lucide-react";
 
 export default function LoginPage() {
-  const [state, formAction, isPending] = useActionState(loginAction, {});
+  const [state, formAction, isPending] = useActionState(loginAction, { error: "" });
 
   return (
     <main className="flex min-h-[100dvh] items-center justify-center bg-zinc-950 px-5 text-zinc-100">
